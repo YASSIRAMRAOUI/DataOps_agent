@@ -1,0 +1,9 @@
+langgraph
+langgraph-supervisor
+langchain-ollama
+langchain-core
+langchain-openai
+langgraphics
+prometheus-client
+requests
+langfuse
